@@ -15,6 +15,8 @@ def exibir_menu():
 
 def main():
 
+   # cadastro_em_massa() # [IMPORTANTE] Execute apenas uma vez
+
     if not criar_banco():
         print("Algum problema aconteceu ao criar o banco")
         raise SystemExit
